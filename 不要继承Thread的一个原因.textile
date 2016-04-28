@@ -1,0 +1,3 @@
+不要继承Thread的一个原因
+
+Thread.join调用了wait，如果继承的类中的run方法中也调用了wait，在某些场景下可能会造成死锁
